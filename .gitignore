@@ -1,0 +1,18 @@
+# Data files
+files/*.docx
+files/*.dsd
+files/backup/
+files/output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
